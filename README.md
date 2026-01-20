@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Vite + Vue 3 项目
 
 快速启动：
@@ -13,3 +14,7 @@ npm run dev
 - 预览: `npm run preview`
 
 项目使用 Vite 和 Vue 3。可按需扩展。
+=======
+# vite-vue3-pc
+vite+vue3基本框架
+>>>>>>> origin/main
